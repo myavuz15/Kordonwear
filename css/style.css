@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap');
+/* Theme tokens */
+:root{--bg:#fafafa;--card:#fff;--ink:#17191c;--mute:#6b6f76;--line:#e4e4e7;--accent:#1f2a44;--on:#fff}
+.dark{--bg:#111316;--card:#1a1d21;--ink:#f1f1f2;--mute:#a1a5ad;--line:#2e3238;--accent:#c9d3ea;--on:#111316}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Jost,system-ui,sans-serif}
+header nav{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;padding:1rem 5%;border-bottom:3px solid var(--accent)}
+nav a{color:inherit;text-decoration:none}nav a.on{border-bottom:2px solid var(--accent)}
+nav .logo{font:700 1.4rem Jost,sans-serif;margin-right:auto}
+main{max-width:1100px;margin:auto;padding:1.5rem 5%;min-height:70vh}
+h1,h2{font-family:Jost,sans-serif;line-height:1.2}
+.banner{background:#0b6e79;color:#fff;padding:3rem 6%;border-radius:4px 48px 4px 4px}
+.banner h1{font-size:clamp(2rem,6vw,3.4rem);margin:0}
+.btn,button,select,input,textarea{font:inherit;padding:.55rem .8rem;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink)}
+.btn{display:inline-block;background:var(--accent);color:#10262e;border:0;font-weight:700;text-decoration:none;cursor:pointer}
+button{cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:1rem;display:flex;flex-direction:column;gap:.4rem}
+.card img{width:100%;aspect-ratio:1;object-fit:contain}.card a{color:inherit}.card .btn{margin-top:auto}
+.stars{color:#c98a0c}.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1rem}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+form{display:flex;flex-direction:column;gap:.7rem;max-width:460px}label input,label textarea{display:block;width:100%}
+.msg{color:var(--accent);font-weight:700}
+.row{display:grid;grid-template-columns:2fr 1fr 90px 1fr auto;gap:.6rem;align-items:center;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.row input{width:100%}footer{text-align:center;padding:1.5rem}
+@media(max-width:700px){.cols{grid-template-columns:1fr}.row{grid-template-columns:1fr 1fr}}
+/* Fashion store styling */
+header nav{border-bottom:1px solid var(--line);background:var(--card)}
+nav .logo{font-weight:600;letter-spacing:.04em}
+h1,h2{font-weight:500}
+.banner{background:#1f2a44;border-radius:0;padding:5rem 7%}
+.banner h1{max-width:14ch;margin-bottom:.5rem}
+.btn{background:var(--accent);color:var(--on);border-radius:2px;font-weight:500;text-align:center}
+.banner .btn{background:#fff;color:#1f2a44}
+.card{border-radius:2px}
+.card img{background:#f1f1f2}
+.card h3{font-size:1rem;font-weight:500;margin:.5rem 0 0}
+.stars{color:var(--mute);font-size:.9rem}
+footer{color:var(--mute);border-top:1px solid var(--line)}
