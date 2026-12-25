@@ -1,6 +1,4 @@
-// Paste your own values: Firebase console > Project settings > Your apps > Web app
-export 
-const firebaseConfig = {
+export const firebaseConfig = {
   apiKey: "AIzaSyDSdEW-6LbOUtDgvmvFx5FYbKyaFsQ82-A",
   authDomain: "kordon-wear.firebaseapp.com",
   projectId: "kordon-wear",
